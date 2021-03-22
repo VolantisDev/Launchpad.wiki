@@ -28,7 +28,7 @@ Additionally, Game Detection in Launchpad means that you don't need to find each
 
 ## Which Tool Should I Use?
 
-While this is a subjective answer, especially coming from the developer of Launchpad, I am determined to make Launchpad the most full-featured, seamless, and easy-to-use game launcher tool out there. It's designed in a more generic way and to be used in a wider array of circumstances than either of the other tools discussed.
+While this is a subjective answer, especially coming from the developer of Launchpad, I am determined to make Launchpad the most full-featured, seamless, and easy-to-use game launcher tool out there. It's designed in a more generic way and to be used in a wider array of circumstances than either of the other tools discussed, while still offering all of the features you expect from those tools.
 
 However, BnetLauncher and OSOL are both amazingly awesome tools in their own right, so if Launchpad doesn't work for you, or you prefer the way that those tools handle things, you absolutely cannot go wrong downloading either one.
 
