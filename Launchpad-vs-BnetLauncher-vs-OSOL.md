@@ -1,6 +1,8 @@
 ## Why another launcher tool?
 
-While extremely useful, I just wasn't satisfied with the level of integration provided by other tools. I designed Launchpad to be able to do the same kinds of things those tools can do, but with a layer of simplicity, power, and a polished UI on top of it.
+Launchpad isn't the only game launcher tool around. The other main players that I'm aware of in this space are [BnetLauncher](https://github.com/dafzor/bnetlauncher) and [OSOL (Origin Steam Overlay Launcher)](https://github.com/WombatFromHell/OriginSteamOverlayLauncher).
+
+While both extremely useful, I just wasn't satisfied with the level of integration provided by other tools. I designed Launchpad to be able to do the same kinds of things those tools can do, but with a layer of simplicity, power, and a polished UI on top of it.
 
 ## How Does Launchpad Compare to BnetLauncher?
 
